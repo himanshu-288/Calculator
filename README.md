@@ -1,31 +1,31 @@
-# 🖼️ GUI Calculator
+# GUI Calculator
 
 A full-featured calculator application built with Python's Tkinter library. This project demonstrates GUI design, event handling, and object-oriented programming principles.
 
 ## Features
 
 ### Core Functionality
-- ✨ **All Basic Operations**: Addition, Subtraction, Multiplication, Division, and Modulo
-- 🔢 **Number Input**: 0-9 digit support with decimal point capability
-- 🧮 **Chain Operations**: Seamlessly chain multiple calculations
-- 🗑️ **Delete Function**: Remove the last character with DEL button
-- 🔄 **Clear Function**: Reset calculator completely with C button
+**All Basic Operations**: Addition, Subtraction, Multiplication, Division, and Modulo
+**Number Input**: 0-9 digit support with decimal point capability
+**Chain Operations**: Seamlessly chain multiple calculations
+**Delete Function**: Remove the last character with DEL button
+- **Clear Function**: Reset calculator completely with C button
 
 ### GUI Design
-- 🎨 **Color-Coded Buttons**: 
+- **Color-Coded Buttons**: 
   - Red: Clear button
   - Orange: Operation buttons (+, -, *, /, %)
   - Green: Equals button
   - Gray: Number buttons
-- 📱 **Responsive Layout**: Fixed-size window (400x500) with proper button scaling
-- 🖥️ **Large Display**: Easy-to-read output screen with bold Arial font
-- 🎯 **Intuitive Layout**: Standard calculator button arrangement
+- **Responsive Layout**: Fixed-size window (400x500) with proper button scaling
+- **Large Display**: Easy-to-read output screen with bold Arial font
+- **Intuitive Layout**: Standard calculator button arrangement
 
 ### Technical Features
-- ✅ **Error Handling**: Division by zero protection and input validation
-- 🔗 **Operation Chaining**: Calculate intermediate results while chaining operations
-- 🎯 **Smart Display**: Automatically formats numbers (removes unnecessary decimals)
-- 🖱️ **Event Handling**: Click-based input with visual feedback on button press
+- **Error Handling**: Division by zero protection and input validation
+- **Operation Chaining**: Calculate intermediate results while chaining operations
+- **Smart Display**: Automatically formats numbers (removes unnecessary decimals)
+- **Event Handling**: Click-based input with visual feedback on button press
 
 ## How to Run
 
@@ -134,12 +134,12 @@ self.root.geometry("400x500")  # width x height
 
 ## Future Enhancement Ideas
 
-- 📊 History of calculations
-- 🔬 Scientific mode (trigonometry, logarithms)
-- 💾 Save/Load previous calculations
-- ⌨️ Keyboard input support
-- 🌙 Dark mode theme
-- 🔊 Sound effects on button press
+- History of calculations
+- Scientific mode (trigonometry, logarithms)
+- Save/Load previous calculations
+- Keyboard input support
+- Dark mode theme
+- Sound effects on button press
 
 ## Dependencies
 - **tkinter**: Standard Python GUI library (no installation needed)
